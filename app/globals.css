@@ -1,0 +1,191 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  background: #eef2f7;
+  min-height: 100vh;
+  color: #1f2937;
+}
+
+/* ---------- Page ---------- */
+.editor-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 16px;
+}
+
+.editor-header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.editor-header h1 {
+  font-size: 30px;
+  letter-spacing: 0.5px;
+  color: #111827;
+}
+
+.editor-header p {
+  margin-top: 8px;
+  color: #6b7280;
+  font-size: 15px;
+}
+
+.editor-hint {
+  text-align: center;
+  margin-top: 22px;
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+/* ---------- Banner card ---------- */
+.banner-card {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  padding: 48px 44px;
+  border-radius: 18px;
+  color: #ffffff;
+  background: linear-gradient(135deg, #0f2c5c 0%, #1d4ed8 55%, #38bdf8 100%);
+  box-shadow: 0 18px 45px rgba(15, 44, 92, 0.35);
+}
+
+/* ---------- Photo area (click to upload) ---------- */
+.photo-field {
+  flex-shrink: 0;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px dashed rgba(255, 255, 255, 0.55);
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.photo-field:hover {
+  border-color: #ffffff;
+  transform: scale(1.04);
+}
+
+.photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.photo-icon {
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 300;
+}
+
+.photo-label {
+  font-size: 12px;
+}
+
+.photo-file-input {
+  display: none;
+}
+
+/* ---------- Banner text ---------- */
+.banner-text {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+}
+
+.banner-name {
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.banner-designation {
+  font-size: 17px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.banner-company-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.company-label {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.banner-company {
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+}
+
+.banner-tagline {
+  font-size: 14px;
+  font-style: italic;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* ---------- Editable fields (click to edit) ---------- */
+.editable-field {
+  cursor: pointer;
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1.5px dashed rgba(255, 255, 255, 0.45);
+  transition: background 0.15s, border-color 0.15s;
+  max-width: 100%;
+}
+
+.editable-field:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+}
+
+.field-placeholder {
+  color: rgba(255, 255, 255, 0.55);
+  font-style: italic;
+}
+
+.editable-input {
+  color: #111827;
+  background: #ffffff;
+  border: 2px solid #1d4ed8;
+  border-radius: 6px;
+  padding: 4px 10px;
+  outline: none;
+  min-width: 200px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  .banner-card {
+    flex-direction: column;
+    text-align: center;
+    padding: 32px 20px;
+  }
+  .banner-company-row {
+    justify-content: center;
+  }
+}
